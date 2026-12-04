@@ -11484,8 +11484,7 @@ const currentProductInfo =
       })
     : null;
 const currentSpecTable =
-  currentProduct &&
-  "specTable" in currentProduct
+  currentProduct && "specTable" in currentProduct
     ? (currentProduct.specTable as {
         columns: string[];
         rows: string[][];
@@ -11494,7 +11493,18 @@ const currentSpecTable =
           value: string;
         }[];
       })
-    : null;
+    : currentProduct && "specifications" in currentProduct
+      ? {
+          columns: ["Specification", "Value"],
+          rows: (
+            currentProduct.specifications as {
+              label: string;
+              value: string;
+            }[]
+          ).map((spec) => [spec.label, spec.value]),
+          commonSpecs: [],
+        }
+      : null;
 const categoryProducts = productOrder[category] || [];
 
 const currentIndex = categoryProducts.indexOf(product);

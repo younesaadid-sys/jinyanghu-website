@@ -426,7 +426,7 @@ const isStairClimber = /stair[\s-]*climb/i.test(productName);
 
           </section>
         ) : (
-          specifications.length > 0 && (
+          activeSpecifications.length > 0 && (
             <div className="mt-8 overflow-hidden rounded-3xl border border-zinc-200 bg-white">
 
               {/* ORIGINAL DESIGN FOR OTHER PRODUCTS */}
@@ -441,7 +441,7 @@ const isStairClimber = /stair[\s-]*climb/i.test(productName);
               </div>
 
               <div className="divide-y divide-zinc-200">
-                {specifications.map((spec) => (
+                {activeSpecifications.map((spec) => (
                   <div
                     key={spec.label}
                     className="grid grid-cols-1 gap-2 px-6 py-4 md:grid-cols-[260px_1fr]"
