@@ -11831,7 +11831,11 @@ const t = await getTranslations("home");
   <ProductOptions
     productName={currentProduct.name}
     capacities={currentOptions.capacities}
-    aboutItems={currentOptions.aboutItems}
+    aboutItems={
+  "aboutItems" in currentProduct
+    ? currentProduct.aboutItems
+    : []
+}
     defaultCapacity={currentOptions.defaultCapacity}
     specifications={
   "specifications" in currentProduct
