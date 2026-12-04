@@ -4,7 +4,7 @@ import { Icon } from "@iconify/react";
 import QuoteModal from "@/app/components/QuoteModal";
 import ProductGallery from "@/app/components/ProductGallery";
 import ProductOptions from "@/app/components/ProductOptions";
-
+import JAProductDetails from "@/app/components/JAProductDetails";
 const productData = {
   // =========================================================
   // JA SERIES
@@ -11369,8 +11369,12 @@ const t = await getTranslations("home");
 )}
 
       {/* KEY FEATURES */}
+      {/* JA SERIES - SPECIAL PRODUCT DETAILS */}
+{product === "ja-series-electric-tank-transporters" && (
+  <JAProductDetails />
+)}
       {/* PRODUCT SPECIFICATIONS TABLE */}
-{currentSpecTable && (
+{product !== "ja-series-electric-tank-transporters" && currentSpecTable && (
   <section className="bg-zinc-100">
     <div className="mx-auto max-w-7xl px-6 py-16 md:py-20">
       <div className="mb-8">
