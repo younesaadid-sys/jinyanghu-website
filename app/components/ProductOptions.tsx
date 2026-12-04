@@ -174,7 +174,7 @@ export default function ProductOptions({
           </div>
 
           <div className="space-y-5 p-6 md:p-8">
-            {aboutItems.map((item) => (
+            {(aboutItems ?? []).map((item) => (
               <div
                 key={item.title}
                 className="flex gap-4"
