@@ -10349,6 +10349,453 @@ advantages: [
     "Industrial intralogistics",
   ],
 },
+"jcd": {
+  name: "JCD",
+  shortName: "JCD",
+
+  description:
+    "Electric stair-climbing machine designed for safe and efficient transport of goods on stairs and uneven access areas.",
+
+  loadCapacity: "Model Specific",
+  driveType: "Electric",
+
+  gallery: [
+    {
+      src: "/products/stair-climbing-machines/jcd.webp",
+      alt: "JCD Electric Stair-Climbing Machine",
+    },
+  ],
+
+  advantages: [
+    "Electric stair climbing assistance",
+    "Compact and easy to operate",
+    "Suitable for goods transportation",
+    "Designed for stairs and difficult access areas",
+  ],
+
+  features: [
+    {
+      icon: "mdi:stairs",
+      title: "Stair-Climbing Capability",
+      text: "Designed to transport goods safely and efficiently up and down stairs.",
+    },
+    {
+      icon: "mdi:flash",
+      title: "Electric Drive",
+      text: "Electric powered system reduces manual effort during stair transport.",
+    },
+    {
+      icon: "mdi:cart",
+      title: "Material Transport",
+      text: "Suitable for moving boxes, equipment and other loads in commercial and industrial environments.",
+    },
+    {
+      icon: "mdi:shield-check",
+      title: "Stable Operation",
+      text: "Designed to provide stable and controlled movement during stair climbing operations.",
+    },
+  ],
+
+  applications: [
+    "Stair transport",
+    "Warehouse material handling",
+    "Commercial deliveries",
+    "Equipment moving",
+    "Building logistics",
+  ],
+},
+
+"jce": {
+  name: "JCE",
+  shortName: "JCE",
+
+  description:
+    "Tracked electric stair-climbing machine designed for stable transport of heavy loads on stairs.",
+
+  loadCapacity: "Model Specific",
+  driveType: "Electric / Tracked",
+
+  gallery: [
+    {
+      src: "/products/stair-climbing-machines/jce.webp",
+      alt: "JCE Tracked Electric Stair-Climbing Machine",
+    },
+  ],
+
+  advantages: [
+    "Tracked stair climbing system",
+    "Stable load transport",
+    "Electric operation",
+    "Suitable for heavy-duty applications",
+  ],
+
+  features: [
+    {
+      icon: "mdi:tank",
+      title: "Tracked Drive System",
+      text: "Tracked structure provides strong grip and stability when moving loads on stairs.",
+    },
+    {
+      icon: "mdi:stairs",
+      title: "Stair Transport",
+      text: "Designed specifically for safe movement on different types of stairways.",
+    },
+    {
+      icon: "mdi:weight-kilogram",
+      title: "Heavy Load Handling",
+      text: "Suitable for transporting heavier goods and equipment in demanding environments.",
+    },
+    {
+      icon: "mdi:flash",
+      title: "Electric Power",
+      text: "Electric drive system reduces operator effort and improves transportation efficiency.",
+    },
+  ],
+
+  applications: [
+    "Heavy equipment transport",
+    "Stairway logistics",
+    "Industrial deliveries",
+    "Warehouse handling",
+    "Building material transport",
+  ],
+},
+
+"jca": {
+  name: "JCA",
+  shortName: "JCA",
+
+  description:
+    "Electric stair-climbing cargo machine designed for efficient movement of goods between different floor levels.",
+
+  loadCapacity: "Model Specific",
+  driveType: "Electric",
+
+  gallery: [
+    {
+      src: "/products/stair-climbing-machines/jca.webp",
+      alt: "JCA Electric Stair-Climbing Cargo Machine",
+    },
+  ],
+
+  advantages: [
+    "Efficient cargo transport",
+    "Electric stair climbing",
+    "Strong supporting platform",
+    "Easy operation",
+  ],
+
+  features: [
+    {
+      icon: "mdi:package-variant",
+      title: "Cargo Transport",
+      text: "Designed for transporting cartons, equipment and other goods safely on stairs.",
+    },
+    {
+      icon: "mdi:stairs",
+      title: "Stair-Climbing System",
+      text: "Allows controlled movement up and down stairs with reduced operator effort.",
+    },
+    {
+      icon: "mdi:flash",
+      title: "Electric Assistance",
+      text: "Electric power system improves efficiency during repetitive transport operations.",
+    },
+    {
+      icon: "mdi:shield-check",
+      title: "Stable Handling",
+      text: "Designed to keep loads stable during transport and stair climbing.",
+    },
+  ],
+
+  applications: [
+    "Cargo delivery",
+    "Warehouse logistics",
+    "Stair transport",
+    "Commercial handling",
+    "Equipment moving",
+  ],
+},
+
+"jcs": {
+  name: "JCS",
+  shortName: "JCS",
+
+  description:
+    "Electric stair-climbing hand truck designed for convenient transportation of goods on stairs and indoor access areas.",
+
+  loadCapacity: "Model Specific",
+  driveType: "Electric",
+
+  gallery: [
+    {
+      src: "/products/stair-climbing-machines/jcs.webp",
+      alt: "JCS Electric Stair-Climbing Hand Truck",
+    },
+  ],
+
+  advantages: [
+    "Compact hand truck design",
+    "Electric stair climbing",
+    "Easy maneuverability",
+    "Suitable for indoor transport",
+  ],
+
+  features: [
+    {
+      icon: "mdi:cart-outline",
+      title: "Compact Hand Truck",
+      text: "Compact design makes the machine suitable for narrow spaces and indoor operations.",
+    },
+    {
+      icon: "mdi:stairs",
+      title: "Stair Movement",
+      text: "Designed for controlled transport of goods up and down stairways.",
+    },
+    {
+      icon: "mdi:steering",
+      title: "Easy Operation",
+      text: "Ergonomic handling system supports convenient control during transport.",
+    },
+    {
+      icon: "mdi:flash",
+      title: "Electric Drive",
+      text: "Electric assistance reduces manual effort and improves transport efficiency.",
+    },
+  ],
+
+  applications: [
+    "Indoor deliveries",
+    "Office equipment transport",
+    "Residential building logistics",
+    "Warehouse handling",
+    "Stairway transport",
+  ],
+},
+
+"jcb": {
+  name: "JCB",
+  shortName: "JCB",
+
+  description:
+    "Electric stair-climbing machine designed for professional material handling and transport in commercial and industrial environments.",
+
+  loadCapacity: "Model Specific",
+  driveType: "Electric",
+
+  gallery: [
+    {
+      src: "/products/stair-climbing-machines/jcb.webp",
+      alt: "JCB Electric Stair-Climbing Machine",
+    },
+  ],
+
+  advantages: [
+    "Professional material handling",
+    "Electric assisted operation",
+    "Stable load support",
+    "Suitable for multiple environments",
+  ],
+
+  features: [
+    {
+      icon: "mdi:stairs",
+      title: "Stair-Climbing Design",
+      text: "Designed for controlled movement of loads on stairs and building access routes.",
+    },
+    {
+      icon: "mdi:flash",
+      title: "Electric Assistance",
+      text: "Electric system helps reduce operator fatigue during repeated transport tasks.",
+    },
+    {
+      icon: "mdi:package",
+      title: "Flexible Load Handling",
+      text: "Suitable for transporting different types of goods and equipment.",
+    },
+    {
+      icon: "mdi:factory",
+      title: "Professional Applications",
+      text: "Designed for commercial, warehouse and industrial material handling operations.",
+    },
+  ],
+
+  applications: [
+    "Industrial material handling",
+    "Commercial deliveries",
+    "Warehouse logistics",
+    "Building transport",
+    "Equipment moving",
+  ],
+},
+
+"jcq-f": {
+  name: "JCQ-F",
+  shortName: "JCQ-F",
+
+  description:
+    "Electric platform stair-climbing machine designed for carrying goods and equipment safely across stairs and flat surfaces.",
+
+  loadCapacity: "Model Specific",
+  driveType: "Electric",
+
+  gallery: [
+    {
+      src: "/products/stair-climbing-machines/jcq-f.webp",
+      alt: "JCQ-F Electric Stair-Climbing Platform Machine",
+    },
+  ],
+
+  advantages: [
+    "Large loading platform",
+    "Electric stair climbing",
+    "Suitable for bulky goods",
+    "Stable transport design",
+  ],
+
+  features: [
+    {
+      icon: "mdi:view-dashboard-outline",
+      title: "Loading Platform",
+      text: "Large platform provides convenient support for transporting bulky goods and equipment.",
+    },
+    {
+      icon: "mdi:stairs",
+      title: "Stair-Climbing Capability",
+      text: "Designed for controlled movement between floors using stairways.",
+    },
+    {
+      icon: "mdi:flash",
+      title: "Electric Drive",
+      text: "Electric power supports efficient movement with reduced physical effort.",
+    },
+    {
+      icon: "mdi:shield-check",
+      title: "Stable Load Support",
+      text: "Platform structure is designed to keep cargo stable during movement.",
+    },
+  ],
+
+  applications: [
+    "Large cargo transport",
+    "Warehouse logistics",
+    "Building deliveries",
+    "Equipment transport",
+    "Commercial material handling",
+  ],
+},
+
+"jcq-l": {
+  name: "JCQ-L",
+  shortName: "JCQ-L",
+
+  description:
+    "Electric stair-climbing platform cart designed for transporting large loads with a spacious loading area and stable structure.",
+
+  loadCapacity: "Model Specific",
+  driveType: "Electric",
+
+  gallery: [
+    {
+      src: "/products/stair-climbing-machines/jcq-l.webp",
+      alt: "JCQ-L Electric Stair-Climbing Platform Cart",
+    },
+  ],
+
+  advantages: [
+    "Large loading area",
+    "Electric powered movement",
+    "Stable platform structure",
+    "Suitable for commercial and industrial transport",
+  ],
+
+  features: [
+    {
+      icon: "mdi:cart-flatbed",
+      title: "Large Platform",
+      text: "Spacious loading platform allows transport of larger goods and multiple items.",
+    },
+    {
+      icon: "mdi:stairs",
+      title: "Stair Transport",
+      text: "Designed for efficient movement of loads between different floor levels.",
+    },
+    {
+      icon: "mdi:flash",
+      title: "Electric Assistance",
+      text: "Electric drive reduces operator effort during transport operations.",
+    },
+    {
+      icon: "mdi:warehouse",
+      title: "Logistics Applications",
+      text: "Suitable for warehouse, commercial and building logistics environments.",
+    },
+  ],
+
+  applications: [
+    "Large load transport",
+    "Warehouse operations",
+    "Commercial deliveries",
+    "Building logistics",
+    "Material handling",
+  ],
+},
+
+"jcl": {
+  name: "JCL",
+  shortName: "JCL",
+
+  description:
+    "Heavy-duty electric stair-climbing machine designed for professional transport of equipment and heavy goods on stairways.",
+
+  loadCapacity: "Model Specific",
+  driveType: "Electric / Tracked",
+
+  gallery: [
+    {
+      src: "/products/stair-climbing-machines/jcl.webp",
+      alt: "JCL Heavy-Duty Electric Stair-Climbing Machine",
+    },
+  ],
+
+  advantages: [
+    "Heavy-duty stair climbing",
+    "Tracked transport system",
+    "Professional equipment handling",
+    "Strong and stable structure",
+  ],
+
+  features: [
+    {
+      icon: "mdi:tank",
+      title: "Tracked Stair System",
+      text: "Tracked mechanism provides reliable traction and stability when climbing stairs.",
+    },
+    {
+      icon: "mdi:weight-kilogram",
+      title: "Heavy-Duty Handling",
+      text: "Designed for transporting heavier equipment and loads in professional applications.",
+    },
+    {
+      icon: "mdi:flash",
+      title: "Electric Operation",
+      text: "Electric drive assists movement and reduces physical effort during transport.",
+    },
+    {
+      icon: "mdi:factory",
+      title: "Professional Use",
+      text: "Suitable for industrial, commercial and specialized equipment transport.",
+    },
+  ],
+
+  applications: [
+    "Heavy equipment transport",
+    "Industrial material handling",
+    "Stair logistics",
+    "Commercial deliveries",
+    "Professional moving operations",
+  ],
+},
 };
 
 
@@ -10485,6 +10932,16 @@ const productOrder: Record<string, string[]> = {
     "jdd30b-15",
     "jdd10-12-5",
   ],
+  "heavy-duty-load-skates": [
+  "jcd",
+  "jce",
+  "jca",
+  "jcs",
+  "jcb",
+  "jcq-f",
+  "jcq-l",
+  "jcl",
+],
 };
 export default async function ProductPage({
   params,
