@@ -10350,14 +10350,34 @@ advantages: [
   ],
 },
 "jcd": {
-  name: "JCD",
+  name: "JCD Electric Stair-Climbing Machine",
   shortName: "JCD",
 
   description:
-    "Electric stair-climbing machine designed for safe and efficient transport of goods on stairs and uneven access areas.",
+    "Electric stair-climbing machine available in 300KG and 400KG load capacities, designed for safe and efficient material transport on stairs.",
 
-  loadCapacity: "Model Specific",
+  loadCapacity: "300KG / 400KG",
   driveType: "Electric",
+
+  options: {
+    defaultCapacity: "300KG",
+    capacities: [
+      {
+        value: "300KG",
+        label: "JCD-300",
+        description: "JCD-300 model",
+        tooltip:
+          "Load Capacity: 300KG | Motor: 500W | Battery: 48V12Ah | Working Time: 4–6 Hours | Platform: 40×30cm",
+      },
+      {
+        value: "400KG",
+        label: "JCD-400",
+        description: "JCD-400 model",
+        tooltip:
+          "Load Capacity: 400KG | Motor: 500W | Battery: 60V13Ah | Working Time: 4–6 Hours | Platform: 40×30cm",
+      },
+    ],
+  },
 
   gallery: [
     {
@@ -10367,38 +10387,38 @@ advantages: [
   ],
 
   advantages: [
-    "Electric stair climbing assistance",
-    "Compact and easy to operate",
-    "Suitable for goods transportation",
-    "Designed for stairs and difficult access areas",
+    "300KG and 400KG models available",
+    "500W electric motor",
+    "4–6 hours working time",
+    "Compact 40×30cm loading platform",
   ],
 
   features: [
     {
-      icon: "mdi:stairs",
-      title: "Stair-Climbing Capability",
-      text: "Designed to transport goods safely and efficiently up and down stairs.",
+      icon: "mdi:engine",
+      title: "500W Motor",
+      text: "Both JCD-300 and JCD-400 use a 500W electric motor.",
     },
     {
-      icon: "mdi:flash",
-      title: "Electric Drive",
-      text: "Electric powered system reduces manual effort during stair transport.",
+      icon: "mdi:battery",
+      title: "Battery Options",
+      text: "JCD-300 uses a 48V12Ah battery while JCD-400 uses a 60V13Ah battery.",
     },
     {
-      icon: "mdi:cart",
-      title: "Material Transport",
-      text: "Suitable for moving boxes, equipment and other loads in commercial and industrial environments.",
+      icon: "mdi:weight-kilogram",
+      title: "300–400KG Capacity",
+      text: "Available with 300KG or 400KG maximum load capacity.",
     },
     {
-      icon: "mdi:shield-check",
-      title: "Stable Operation",
-      text: "Designed to provide stable and controlled movement during stair climbing operations.",
+      icon: "mdi:speedometer",
+      title: "4–7 m/min",
+      text: "Designed for controlled stair climbing at a speed of 4–7 meters per minute.",
     },
   ],
 
   applications: [
-    "Stair transport",
-    "Warehouse material handling",
+    "Stairway material transport",
+    "Warehouse handling",
     "Commercial deliveries",
     "Equipment moving",
     "Building logistics",
@@ -10406,392 +10426,518 @@ advantages: [
 },
 
 "jce": {
-  name: "JCE",
+  name: "JCE Electric Stair-Climbing Machine",
   shortName: "JCE",
 
   description:
-    "Tracked electric stair-climbing machine designed for stable transport of heavy loads on stairs.",
+    "Heavy-duty electric stair-climbing machine with a 250KG load capacity, 850W motor and tracked transport system.",
 
-  loadCapacity: "Model Specific",
+  loadCapacity: "250KG",
   driveType: "Electric / Tracked",
+
+  options: {
+    defaultCapacity: "250KG",
+    capacities: [
+      {
+        value: "250KG",
+        label: "JCE-250",
+        description: "JCE-250 model",
+        tooltip:
+          "Load Capacity: 250KG | Motor: 850W | Battery: 48V16Ah | Working Time: 4–5 Hours | Platform: 53×40cm",
+      },
+    ],
+  },
 
   gallery: [
     {
       src: "/products/stair-climbing-machines/jce.webp",
-      alt: "JCE Tracked Electric Stair-Climbing Machine",
+      alt: "JCE-250 Electric Stair-Climbing Machine",
     },
   ],
 
   advantages: [
-    "Tracked stair climbing system",
-    "Stable load transport",
-    "Electric operation",
-    "Suitable for heavy-duty applications",
+    "250KG load capacity",
+    "Powerful 850W motor",
+    "48V16Ah battery",
+    "Tracked stair-climbing system",
   ],
 
   features: [
     {
-      icon: "mdi:tank",
-      title: "Tracked Drive System",
-      text: "Tracked structure provides strong grip and stability when moving loads on stairs.",
+      icon: "mdi:engine",
+      title: "850W Motor",
+      text: "Powerful 850W electric motor provides reliable stair-climbing performance.",
     },
     {
-      icon: "mdi:stairs",
-      title: "Stair Transport",
-      text: "Designed specifically for safe movement on different types of stairways.",
+      icon: "mdi:battery",
+      title: "48V16Ah Battery",
+      text: "Equipped with a 48V16Ah battery for approximately 4–5 hours of operation.",
     },
     {
       icon: "mdi:weight-kilogram",
-      title: "Heavy Load Handling",
-      text: "Suitable for transporting heavier goods and equipment in demanding environments.",
+      title: "250KG Capacity",
+      text: "Designed to transport loads up to 250KG.",
     },
     {
-      icon: "mdi:flash",
-      title: "Electric Power",
-      text: "Electric drive system reduces operator effort and improves transportation efficiency.",
+      icon: "mdi:speedometer",
+      title: "4–7 m/min",
+      text: "Operating stair-climbing speed of approximately 4–7 meters per minute.",
     },
   ],
 
   applications: [
     "Heavy equipment transport",
     "Stairway logistics",
-    "Industrial deliveries",
     "Warehouse handling",
+    "Commercial deliveries",
     "Building material transport",
   ],
 },
 
 "jca": {
-  name: "JCA",
+  name: "JCA Electric Stair-Climbing Machine",
   shortName: "JCA",
 
   description:
-    "Electric stair-climbing cargo machine designed for efficient movement of goods between different floor levels.",
+    "High-capacity electric stair-climbing machine available in 400KG and 500KG versions with a powerful 1500W motor and hydraulic support rod.",
 
-  loadCapacity: "Model Specific",
+  loadCapacity: "400KG / 500KG",
   driveType: "Electric",
+
+  options: {
+    defaultCapacity: "400KG",
+    capacities: [
+      {
+        value: "400KG",
+        label: "JCA-400",
+        description: "JCA-400 model",
+        tooltip:
+          "Load Capacity: 400KG | Motor: 1500W | Battery: 48V12Ah | Working Time: 4–5 Hours | Platform: 74×60cm",
+      },
+      {
+        value: "500KG",
+        label: "JCA-500",
+        description: "JCA-500 model",
+        tooltip:
+          "Load Capacity: 500KG | Motor: 1500W | Battery: 60V13Ah | Working Time: 4–5 Hours | Platform: 74×60cm",
+      },
+    ],
+  },
 
   gallery: [
     {
       src: "/products/stair-climbing-machines/jca.webp",
-      alt: "JCA Electric Stair-Climbing Cargo Machine",
+      alt: "JCA Electric Stair-Climbing Machine",
     },
   ],
 
   advantages: [
-    "Efficient cargo transport",
-    "Electric stair climbing",
-    "Strong supporting platform",
-    "Easy operation",
+    "Up to 500KG load capacity",
+    "Powerful 1500W motor",
+    "Hydraulic support rod",
+    "Large 74×60cm loading platform",
   ],
 
   features: [
     {
-      icon: "mdi:package-variant",
-      title: "Cargo Transport",
-      text: "Designed for transporting cartons, equipment and other goods safely on stairs.",
+      icon: "mdi:engine",
+      title: "1500W Motor",
+      text: "Both JCA-400 and JCA-500 are equipped with a powerful 1500W motor.",
     },
     {
-      icon: "mdi:stairs",
-      title: "Stair-Climbing System",
-      text: "Allows controlled movement up and down stairs with reduced operator effort.",
+      icon: "mdi:hydraulic-oil-level",
+      title: "Hydraulic Support",
+      text: "Equipped with a hydraulic support rod for improved loading stability.",
     },
     {
-      icon: "mdi:flash",
-      title: "Electric Assistance",
-      text: "Electric power system improves efficiency during repetitive transport operations.",
+      icon: "mdi:weight-kilogram",
+      title: "400–500KG Capacity",
+      text: "Choose between 400KG and 500KG load capacity versions.",
     },
     {
-      icon: "mdi:shield-check",
-      title: "Stable Handling",
-      text: "Designed to keep loads stable during transport and stair climbing.",
+      icon: "mdi:speedometer",
+      title: "4–7 m/min",
+      text: "Controlled stair-climbing speed of approximately 4–7 meters per minute.",
     },
   ],
 
   applications: [
-    "Cargo delivery",
-    "Warehouse logistics",
-    "Stair transport",
-    "Commercial handling",
-    "Equipment moving",
+    "Heavy cargo transport",
+    "Industrial equipment moving",
+    "Stairway logistics",
+    "Warehouse handling",
+    "Commercial deliveries",
   ],
 },
 
 "jcs": {
-  name: "JCS",
+  name: "JCS Electric Stair-Climbing Machine",
   shortName: "JCS",
 
   description:
-    "Electric stair-climbing hand truck designed for convenient transportation of goods on stairs and indoor access areas.",
+    "Compact electric stair-climbing machine available in 300KG and 400KG versions for professional cargo and equipment transport.",
 
-  loadCapacity: "Model Specific",
+  loadCapacity: "300KG / 400KG",
   driveType: "Electric",
+
+  options: {
+    defaultCapacity: "300KG",
+    capacities: [
+      {
+        value: "300KG",
+        label: "JCS-300",
+        description: "JCS-300 model",
+        tooltip:
+          "Load Capacity: 300KG | Motor: 850W | Battery: 48V12Ah | Working Time: 4–6 Hours | Platform: 40×30cm",
+      },
+      {
+        value: "400KG",
+        label: "JCS-400",
+        description: "JCS-400 model",
+        tooltip:
+          "Load Capacity: 400KG | Motor: 1000W | Battery: 60V13Ah | Working Time: 4–6 Hours | Platform: 40×30cm",
+      },
+    ],
+  },
 
   gallery: [
     {
       src: "/products/stair-climbing-machines/jcs.webp",
-      alt: "JCS Electric Stair-Climbing Hand Truck",
+      alt: "JCS Electric Stair-Climbing Machine",
     },
   ],
 
   advantages: [
-    "Compact hand truck design",
-    "Electric stair climbing",
-    "Easy maneuverability",
-    "Suitable for indoor transport",
+    "300KG and 400KG versions",
+    "850W or 1000W motor",
+    "4–6 hours working time",
+    "Compact 40×30cm platform",
   ],
 
   features: [
     {
-      icon: "mdi:cart-outline",
-      title: "Compact Hand Truck",
-      text: "Compact design makes the machine suitable for narrow spaces and indoor operations.",
+      icon: "mdi:engine",
+      title: "Powerful Electric Drive",
+      text: "JCS-300 uses an 850W motor while JCS-400 uses a 1000W motor.",
     },
     {
-      icon: "mdi:stairs",
-      title: "Stair Movement",
-      text: "Designed for controlled transport of goods up and down stairways.",
+      icon: "mdi:battery",
+      title: "Long Working Time",
+      text: "Designed for approximately 4–6 hours of operation.",
     },
     {
-      icon: "mdi:steering",
-      title: "Easy Operation",
-      text: "Ergonomic handling system supports convenient control during transport.",
+      icon: "mdi:weight-kilogram",
+      title: "300–400KG Capacity",
+      text: "Available with 300KG or 400KG maximum load capacity.",
     },
     {
-      icon: "mdi:flash",
-      title: "Electric Drive",
-      text: "Electric assistance reduces manual effort and improves transport efficiency.",
+      icon: "mdi:speedometer",
+      title: "4–7 m/min",
+      text: "Provides controlled stair-climbing movement at 4–7 meters per minute.",
     },
   ],
 
   applications: [
+    "Cargo transport",
     "Indoor deliveries",
-    "Office equipment transport",
-    "Residential building logistics",
-    "Warehouse handling",
-    "Stairway transport",
-  ],
-},
-
-"jcb": {
-  name: "JCB",
-  shortName: "JCB",
-
-  description:
-    "Electric stair-climbing machine designed for professional material handling and transport in commercial and industrial environments.",
-
-  loadCapacity: "Model Specific",
-  driveType: "Electric",
-
-  gallery: [
-    {
-      src: "/products/stair-climbing-machines/jcb.webp",
-      alt: "JCB Electric Stair-Climbing Machine",
-    },
-  ],
-
-  advantages: [
-    "Professional material handling",
-    "Electric assisted operation",
-    "Stable load support",
-    "Suitable for multiple environments",
-  ],
-
-  features: [
-    {
-      icon: "mdi:stairs",
-      title: "Stair-Climbing Design",
-      text: "Designed for controlled movement of loads on stairs and building access routes.",
-    },
-    {
-      icon: "mdi:flash",
-      title: "Electric Assistance",
-      text: "Electric system helps reduce operator fatigue during repeated transport tasks.",
-    },
-    {
-      icon: "mdi:package",
-      title: "Flexible Load Handling",
-      text: "Suitable for transporting different types of goods and equipment.",
-    },
-    {
-      icon: "mdi:factory",
-      title: "Professional Applications",
-      text: "Designed for commercial, warehouse and industrial material handling operations.",
-    },
-  ],
-
-  applications: [
-    "Industrial material handling",
-    "Commercial deliveries",
     "Warehouse logistics",
     "Building transport",
     "Equipment moving",
   ],
 },
 
+"jcb": {
+  name: "JCB Electric Platform Transport Cart",
+  shortName: "JCB",
+
+  description:
+    "Electric platform transport cart with a 500KG maximum load capacity, 250W gearless motor and detachable lithium-ion battery.",
+
+  loadCapacity: "500KG",
+  driveType: "Electric",
+
+  options: {
+    defaultCapacity: "500KG",
+    capacities: [
+      {
+        value: "500KG",
+        label: "JCB 90×60",
+        description: "JCB 90×60 platform model",
+        tooltip:
+          "Load Capacity: 500KG | Motor: Gearless 250W | Battery: 36V8Ah | Speed: 0–5 km/h | Driving Range: up to 30km",
+      },
+    ],
+  },
+
+  gallery: [
+    {
+      src: "/products/stair-climbing-machines/jcb.webp",
+      alt: "JCB Electric Platform Transport Cart",
+    },
+  ],
+
+  advantages: [
+    "500KG maximum load capacity",
+    "Up to 30km theoretical driving range",
+    "Detachable lithium-ion battery",
+    "Electronic and physical braking system",
+  ],
+
+  features: [
+    {
+      icon: "mdi:engine",
+      title: "250W Gearless Motor",
+      text: "Equipped with an efficient 250W gearless electric motor.",
+    },
+    {
+      icon: "mdi:battery",
+      title: "36V8Ah Lithium Battery",
+      text: "Detachable lithium-ion battery with approximately 4–5 hours charging time.",
+    },
+    {
+      icon: "mdi:speedometer",
+      title: "0–5 km/h",
+      text: "Maximum transport speed of approximately 5 kilometers per hour.",
+    },
+    {
+      icon: "mdi:car-brake-alert",
+      title: "Dual Braking System",
+      text: "Uses electronic point braking together with a physical brake.",
+    },
+  ],
+
+  applications: [
+    "Warehouse transport",
+    "Factory material movement",
+    "Commercial deliveries",
+    "Large cargo transport",
+    "Industrial logistics",
+  ],
+},
+
 "jcq-f": {
-  name: "JCQ-F",
+  name: "JCQ-F Electric Platform Transport Cart",
   shortName: "JCQ-F",
 
   description:
-    "Electric platform stair-climbing machine designed for carrying goods and equipment safely across stairs and flat surfaces.",
+    "Electric platform cart available in 500KG and 1000KG versions, designed for efficient heavy-load transportation in factories, warehouses and commercial environments.",
 
-  loadCapacity: "Model Specific",
+  loadCapacity: "500KG / 1000KG",
   driveType: "Electric",
+
+  options: {
+    defaultCapacity: "500KG",
+    capacities: [
+      {
+        value: "500KG",
+        label: "JCQ-F 90×60",
+        description: "JCQ-F 90×60 platform",
+        tooltip:
+          "Load Capacity: 500KG | Motor: Gearless 250W | Battery: 36V8Ah | Speed: 0–5 km/h | Range: up to 30km",
+      },
+      {
+        value: "1000KG",
+        label: "JCQ-F 110×70",
+        description: "JCQ-F 110×70 platform",
+        tooltip:
+          "Load Capacity: 1000KG | Motor: 350W Reducer Motor | Battery: 36V8Ah | Speed: 0–7 km/h | Range: up to 30km",
+      },
+    ],
+  },
 
   gallery: [
     {
       src: "/products/stair-climbing-machines/jcq-f.webp",
-      alt: "JCQ-F Electric Stair-Climbing Platform Machine",
+      alt: "JCQ-F Electric Platform Transport Cart",
     },
   ],
 
   advantages: [
-    "Large loading platform",
-    "Electric stair climbing",
-    "Suitable for bulky goods",
-    "Stable transport design",
+    "500KG or 1000KG load capacity",
+    "Up to 30km theoretical range",
+    "Detachable lithium-ion battery",
+    "Optional standalone trailer",
   ],
 
   features: [
     {
-      icon: "mdi:view-dashboard-outline",
-      title: "Loading Platform",
-      text: "Large platform provides convenient support for transporting bulky goods and equipment.",
+      icon: "mdi:weight-kilogram",
+      title: "Up to 1000KG Capacity",
+      text: "Available in 500KG and 1000KG load capacity configurations.",
     },
     {
-      icon: "mdi:stairs",
-      title: "Stair-Climbing Capability",
-      text: "Designed for controlled movement between floors using stairways.",
+      icon: "mdi:battery",
+      title: "36V8Ah Battery",
+      text: "Detachable lithium-ion battery with approximately 4–5 hours charging duration.",
     },
     {
-      icon: "mdi:flash",
-      title: "Electric Drive",
-      text: "Electric power supports efficient movement with reduced physical effort.",
+      icon: "mdi:speedometer",
+      title: "Up to 7 km/h",
+      text: "The larger version provides a maximum speed of approximately 7 km/h.",
     },
     {
-      icon: "mdi:shield-check",
-      title: "Stable Load Support",
-      text: "Platform structure is designed to keep cargo stable during movement.",
+      icon: "mdi:truck-trailer",
+      title: "Trailer Compatible",
+      text: "Can be equipped with a 59.5×28cm foot pedal trailer using 10-inch solid wheels.",
     },
   ],
 
   applications: [
-    "Large cargo transport",
+    "Heavy cargo transport",
     "Warehouse logistics",
-    "Building deliveries",
-    "Equipment transport",
-    "Commercial material handling",
+    "Factory transport",
+    "Commercial deliveries",
+    "Industrial material handling",
   ],
 },
 
 "jcq-l": {
-  name: "JCQ-L",
+  name: "JCQ-L Electric Platform Transport Cart",
   shortName: "JCQ-L",
 
   description:
-    "Electric stair-climbing platform cart designed for transporting large loads with a spacious loading area and stable structure.",
+    "Electric platform transport cart with protective side rails, available in 500KG and 1000KG configurations for secure heavy-load handling.",
 
-  loadCapacity: "Model Specific",
+  loadCapacity: "500KG / 1000KG",
   driveType: "Electric",
+
+  options: {
+    defaultCapacity: "500KG",
+    capacities: [
+      {
+        value: "500KG",
+        label: "JCQ-L 90×60",
+        description: "JCQ-L 90×60 platform",
+        tooltip:
+          "Load Capacity: 500KG | Motor: Gearless 250W | Battery: 36V8Ah | Speed: 0–5 km/h | Range: up to 30km",
+      },
+      {
+        value: "1000KG",
+        label: "JCQ-L 110×70",
+        description: "JCQ-L 110×70 platform",
+        tooltip:
+          "Load Capacity: 1000KG | Motor: 350W Reducer Motor | Battery: 36V8Ah | Speed: 0–7 km/h | Range: up to 30km",
+      },
+    ],
+  },
 
   gallery: [
     {
       src: "/products/stair-climbing-machines/jcq-l.webp",
-      alt: "JCQ-L Electric Stair-Climbing Platform Cart",
+      alt: "JCQ-L Electric Platform Transport Cart",
     },
   ],
 
   advantages: [
-    "Large loading area",
-    "Electric powered movement",
-    "Stable platform structure",
-    "Suitable for commercial and industrial transport",
+    "Protective side rail design",
+    "500KG and 1000KG versions",
+    "Up to 30km theoretical range",
+    "Detachable lithium-ion battery",
   ],
 
   features: [
     {
-      icon: "mdi:cart-flatbed",
-      title: "Large Platform",
-      text: "Spacious loading platform allows transport of larger goods and multiple items.",
+      icon: "mdi:shield-outline",
+      title: "Protective Side Rails",
+      text: "Raised platform rails help keep transported cargo securely positioned.",
     },
     {
-      icon: "mdi:stairs",
-      title: "Stair Transport",
-      text: "Designed for efficient movement of loads between different floor levels.",
+      icon: "mdi:weight-kilogram",
+      title: "Up to 1000KG Capacity",
+      text: "Available with maximum load capacities of 500KG or 1000KG.",
     },
     {
-      icon: "mdi:flash",
-      title: "Electric Assistance",
-      text: "Electric drive reduces operator effort during transport operations.",
+      icon: "mdi:battery",
+      title: "36V8Ah Battery",
+      text: "Detachable lithium-ion battery designed for convenient charging and replacement.",
     },
     {
-      icon: "mdi:warehouse",
-      title: "Logistics Applications",
-      text: "Suitable for warehouse, commercial and building logistics environments.",
+      icon: "mdi:speedometer",
+      title: "Up to 7 km/h",
+      text: "Maximum speed ranges from 5 km/h to 7 km/h depending on the selected model.",
     },
   ],
 
   applications: [
-    "Large load transport",
-    "Warehouse operations",
-    "Commercial deliveries",
-    "Building logistics",
-    "Material handling",
+    "Warehouse material transport",
+    "Factory logistics",
+    "Heavy cargo handling",
+    "Commercial transport",
+    "Industrial material movement",
   ],
 },
 
 "jcl": {
-  name: "JCL",
+  name: "JCL Electric Stair-Climbing Machine",
   shortName: "JCL",
 
   description:
-    "Heavy-duty electric stair-climbing machine designed for professional transport of equipment and heavy goods on stairways.",
+    "Electric stair-climbing machine available in 300KG and 400KG load capacities with a 500W motor and larger 50×41cm loading platform.",
 
-  loadCapacity: "Model Specific",
-  driveType: "Electric / Tracked",
+  loadCapacity: "300KG / 400KG",
+  driveType: "Electric",
+
+  options: {
+    defaultCapacity: "300KG",
+    capacities: [
+      {
+        value: "300KG",
+        label: "JCL-300",
+        description: "JCL-300 model",
+        tooltip:
+          "Load Capacity: 300KG | Motor: 500W | Battery: 48V12Ah | Working Time: 4–6 Hours | Platform: 50×41cm",
+      },
+      {
+        value: "400KG",
+        label: "JCL-400",
+        description: "JCL-400 model",
+        tooltip:
+          "Load Capacity: 400KG | Motor: 500W | Battery: 60V13Ah | Working Time: 4–6 Hours | Platform: 50×41cm",
+      },
+    ],
+  },
 
   gallery: [
     {
       src: "/products/stair-climbing-machines/jcl.webp",
-      alt: "JCL Heavy-Duty Electric Stair-Climbing Machine",
+      alt: "JCL Electric Stair-Climbing Machine",
     },
   ],
 
   advantages: [
-    "Heavy-duty stair climbing",
-    "Tracked transport system",
-    "Professional equipment handling",
-    "Strong and stable structure",
+    "300KG and 400KG versions",
+    "500W electric motor",
+    "Large 50×41cm platform",
+    "4–6 hours working time",
   ],
 
   features: [
     {
-      icon: "mdi:tank",
-      title: "Tracked Stair System",
-      text: "Tracked mechanism provides reliable traction and stability when climbing stairs.",
+      icon: "mdi:engine",
+      title: "500W Motor",
+      text: "Both JCL-300 and JCL-400 are equipped with a 500W electric motor.",
+    },
+    {
+      icon: "mdi:battery",
+      title: "Battery Options",
+      text: "JCL-300 uses 48V12Ah while JCL-400 uses a 60V13Ah battery.",
     },
     {
       icon: "mdi:weight-kilogram",
-      title: "Heavy-Duty Handling",
-      text: "Designed for transporting heavier equipment and loads in professional applications.",
+      title: "300–400KG Capacity",
+      text: "Available in 300KG and 400KG load capacity configurations.",
     },
     {
-      icon: "mdi:flash",
-      title: "Electric Operation",
-      text: "Electric drive assists movement and reduces physical effort during transport.",
-    },
-    {
-      icon: "mdi:factory",
-      title: "Professional Use",
-      text: "Suitable for industrial, commercial and specialized equipment transport.",
+      icon: "mdi:speedometer",
+      title: "4–7 m/min",
+      text: "Designed for controlled stair transport at approximately 4–7 meters per minute.",
     },
   ],
 
   applications: [
     "Heavy equipment transport",
-    "Industrial material handling",
-    "Stair logistics",
+    "Stairway logistics",
+    "Warehouse material handling",
     "Commercial deliveries",
     "Professional moving operations",
   ],
