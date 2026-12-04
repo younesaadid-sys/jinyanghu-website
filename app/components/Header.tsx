@@ -616,7 +616,62 @@ const products: Record<
     },
   ],
   "heavy-duty-load-skates": [
-  // products هنا
+  {
+  name: "JCD",
+  slug: "jcd",
+  description:
+    "Electric stair-climbing machine designed for safe and efficient transport on stairs.",
+  image: "/products/stair-climbing-machines/jcd.webp",
+},
+{
+  name: "JCE",
+  slug: "jce",
+  description:
+    "Electric stair-climbing machine designed for material handling and stair transport.",
+  image: "/products/stair-climbing-machines/jce.webp",
+},
+{
+  name: "JCA",
+  slug: "jca",
+  description:
+    "Electric stair-climbing transport machine for efficient movement of goods on stairs.",
+  image: "/products/stair-climbing-machines/jca.webp",
+},
+{
+  name: "JCS",
+  slug: "jcs",
+  description:
+    "Electric stair-climbing machine designed for stable and convenient cargo transport.",
+  image: "/products/stair-climbing-machines/jcs.webp",
+},
+{
+  name: "JCB",
+  slug: "jcb",
+  description:
+    "Electric stair-climbing machine for industrial and commercial material handling.",
+  image: "/products/stair-climbing-machines/jcb.webp",
+},
+{
+  name: "JCQ-F",
+  slug: "jcq-f",
+  description:
+    "Electric stair-climbing platform machine designed for transporting loads safely on stairs.",
+  image: "/products/stair-climbing-machines/jcq-f.webp",
+},
+{
+  name: "JCQ-L",
+  slug: "jcq-l",
+  description:
+    "Electric stair-climbing platform machine with a large loading area for cargo transport.",
+  image: "/products/stair-climbing-machines/jcq-l.webp",
+},
+{
+  name: "JCL",
+  slug: "jcl",
+  description:
+    "Heavy-duty electric stair-climbing machine designed for professional material transport.",
+  image: "/products/stair-climbing-machines/jcl.webp",
+},
 ],
 };
 
