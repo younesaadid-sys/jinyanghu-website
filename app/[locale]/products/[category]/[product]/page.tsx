@@ -10770,36 +10770,59 @@ specifications: [
   driveType: "Electric",
 
   options: {
-    defaultCapacity: "500KG",
-    capacities: [
-      {
-        value: "500KG",
-        label: "JCB 90×60",
-        description: "JCB 90×60 platform model",
-        tooltip:
-          "Load Capacity: 500KG | Motor: Gearless 250W | Battery: 36V8Ah | Speed: 0–5 km/h | Driving Range: up to 30km",
-      },
-    ],
-  },
+  defaultCapacity: "500KG",
+  capacities: [
+    {
+      value: "500KG",
+      label: "JCB 90×60",
+      description: "500KG electric platform transport cart",
+      tooltip:
+        "Load Capacity: 500KG | Motor: Gearless 250W | Battery: 36V8Ah | Speed: 0–5 km/h | Range: up to 30km",
+    },
+  ],
+},
   aboutItems: [
   {
     title: "500KG Load Capacity",
-    text: "Heavy-duty electric platform cart for commercial and industrial transport.",
+    text: "Designed for transporting loads up to 500KG.",
+  },
+  {
+    title: "250W Gearless Motor",
+    text: "Efficient electric motor for warehouse and commercial transport.",
   },
   {
     title: "Up to 30KM Driving Range",
-    text: "Theoretical range depends on the transported load.",
-  },
-  {
-    title: "Detachable Lithium Battery",
-    text: "36V8Ah battery with approximately 4–5 hours charging time.",
+    text: "Theoretical driving range depends on the transported load.",
   },
   {
     title: "Dual Braking System",
     text: "Electronic point brake combined with a physical brake.",
   },
 ],
-
+  specifications: [
+  { label: "Model", value: "JCB 90×60" },
+  { label: "Actual Dimensions", value: "90×60×3cm" },
+  { label: "Motor Power", value: "Gearless 250W" },
+  { label: "Maximum Load Capacity", value: "500KG" },
+  { label: "Speed", value: "0–5 km/h" },
+  { label: "Charger", value: "42V 2A" },
+  { label: "Charging Duration", value: "4–5 hours" },
+  { label: "Driving Range", value: "0–30 km theoretical range" },
+  { label: "Battery Type", value: "Detachable ternary lithium-ion battery" },
+  { label: "Battery Power", value: "36V8Ah" },
+  { label: "Tire Size", value: "6.5-inch aluminum alloy wheel hub with solid rubber tires" },
+  { label: "Brake Type", value: "Electronic point brake + physical brake" },
+  { label: "Handrail Height", value: "100cm" },
+  { label: "Empty Weight", value: "30KG" },
+  { label: "Platform Ground Clearance", value: "22cm" },
+  { label: "Battery Box Ground Clearance", value: "9cm" },
+  { label: "Dimensions Within Fence", value: "86×56cm" },
+  { label: "Net Loading Platform Size", value: "81×60cm" },
+  { label: "Cart Board to Handrail Height", value: "78cm" },
+  { label: "Cart Board Thickness", value: "3cm" },
+  { label: "Fence Height", value: "7cm" },
+  { label: "Baffle Dimensions", value: "50×14cm" },
+],
   gallery: [
     {
       src: "/products/stair-climbing-machines/jcb.webp",
@@ -10857,41 +10880,68 @@ specifications: [
   driveType: "Electric",
 
   options: {
-    defaultCapacity: "500KG",
-    capacities: [
-      {
-        value: "500KG",
-        label: "JCQ-F 90×60",
-        description: "JCQ-F 90×60 platform",
-        tooltip:
-          "Load Capacity: 500KG | Motor: Gearless 250W | Battery: 36V8Ah | Speed: 0–5 km/h | Range: up to 30km",
-      },
-      {
-        value: "1000KG",
-        label: "JCQ-F 110×70",
-        description: "JCQ-F 110×70 platform",
-        tooltip:
-          "Load Capacity: 1000KG | Motor: 350W Reducer Motor | Battery: 36V8Ah | Speed: 0–7 km/h | Range: up to 30km",
-      },
-    ],
-  },
+  defaultCapacity: "500KG",
+  capacities: [
+    {
+      value: "500KG",
+      label: "JCQ-F 90×60",
+      description: "500KG electric platform transport cart",
+      tooltip:
+        "Load Capacity: 500KG | Motor: Gearless 250W | Battery: 36V8Ah | Speed: 0–5 km/h | Range: up to 30km",
+    },
+    {
+      value: "1000KG",
+      label: "JCQ-F 110×70",
+      description: "1000KG electric platform transport cart",
+      tooltip:
+        "Load Capacity: 1000KG | Motor: 350W reducer motor | Battery: 36V8Ah | Speed: 0–7 km/h | Range: up to 30km",
+    },
+  ],
+},
   aboutItems: [
   {
     title: "500KG / 1000KG Capacity",
-    text: "Available with 90×60cm and 110×70cm platform configurations.",
+    text: "Available in two platform sizes for different load requirements.",
   },
   {
-    title: "Up to 7KM/H",
-    text: "Maximum speed depends on the selected model.",
+    title: "Up to 30KM Driving Range",
+    text: "Designed for long-distance material transport in warehouses and factories.",
   },
   {
-    title: "Up to 30KM Range",
-    text: "Designed for efficient factory and warehouse transportation.",
+    title: "Detachable Lithium Battery",
+    text: "36V8Ah battery with approximately 4–5 hours charging time.",
   },
   {
     title: "Optional Trailer",
-    text: "Compatible with a standalone foot-pedal trailer.",
+    text: "Compatible with a standalone foot-pedal trailer for additional transport capacity.",
   },
+],
+  specifications: [
+  { label: "Models", value: "JCQ-F 90×60 / JCQ-F 110×70" },
+  { label: "Actual Dimensions", value: "90×60×3cm / 110×70×3cm" },
+  { label: "Motor Power", value: "Gearless 250W / 350W reducer motor" },
+  { label: "Maximum Load Capacity", value: "500KG / 1000KG" },
+  { label: "Speed", value: "0–5 km/h / 0–7 km/h" },
+  { label: "Charger", value: "42V 2A" },
+  { label: "Charging Duration", value: "4–5 hours" },
+  { label: "Driving Range", value: "0–30 km theoretical range" },
+  { label: "Battery Type", value: "Detachable ternary lithium-ion battery" },
+  { label: "Battery Power", value: "36V8Ah" },
+  { label: "Tire Size", value: "6.5-inch aluminum alloy wheel hub with solid rubber tires" },
+  { label: "Brake Type", value: "Electronic point brake + physical brake" },
+  { label: "Handrail Height", value: "100cm" },
+  { label: "Empty Weight", value: "30KG / 37.3KG" },
+  { label: "Platform Ground Clearance", value: "22cm" },
+  { label: "Battery Box Ground Clearance", value: "9cm" },
+  { label: "Dimensions Within Fence", value: "86×56cm / 106×65.5cm" },
+  { label: "Net Loading Platform Size", value: "81×60cm / 99×70cm" },
+  { label: "Cart Board to Handrail Height", value: "78cm" },
+  { label: "Cart Board Thickness", value: "3cm" },
+  { label: "Fence Height", value: "7cm" },
+  { label: "Baffle Dimensions", value: "50×14cm / 60×14cm" },
+  { label: "Trailer Foot Pedal Size", value: "59.5×28cm" },
+  { label: "Trailer Wheels", value: "10-inch solid wheels" },
+  { label: "Standalone Trailer Weight", value: "13KG" },
 ],
   gallery: [
     {
@@ -10950,41 +11000,132 @@ specifications: [
   driveType: "Electric",
 
   options: {
-    defaultCapacity: "500KG",
-    capacities: [
+  defaultCapacity: "500KG",
+  capacities: [
+  {
+    value: "500KG",
+    label: "JCQ-L 90×60",
+    description:
+      "500KG electric platform transport cart with protective side rails",
+    tooltip:
+      "Load Capacity: 500KG | Motor: Gearless 250W | Battery: 36V8Ah | Speed: 0–5 km/h | Range: up to 30km",
+
+    specifications: [
+      { label: "Model", value: "JCQ-L 90×60" },
+      { label: "Actual Dimensions", value: "90×60×3cm" },
+      { label: "Motor Power", value: "Gearless 250W" },
+      { label: "Maximum Load Capacity", value: "500KG" },
+      { label: "Speed", value: "0–5 km/h" },
+      { label: "Charger", value: "42V 2A" },
+      { label: "Charging Duration", value: "4–5 hours" },
+      { label: "Driving Range", value: "0–30 km theoretical range" },
       {
-        value: "500KG",
-        label: "JCQ-L 90×60",
-        description: "JCQ-L 90×60 platform",
-        tooltip:
-          "Load Capacity: 500KG | Motor: Gearless 250W | Battery: 36V8Ah | Speed: 0–5 km/h | Range: up to 30km",
+        label: "Battery Type",
+        value: "Detachable ternary lithium-ion battery",
       },
+      { label: "Battery Power", value: "36V8Ah" },
+      { label: "Tire Size", value: "6.5-inch solid rubber tires" },
       {
-        value: "1000KG",
-        label: "JCQ-L 110×70",
-        description: "JCQ-L 110×70 platform",
-        tooltip:
-          "Load Capacity: 1000KG | Motor: 350W Reducer Motor | Battery: 36V8Ah | Speed: 0–7 km/h | Range: up to 30km",
+        label: "Brake Type",
+        value: "Electronic point brake + physical brake",
       },
+      { label: "Handrail Height", value: "100cm" },
+      { label: "Empty Weight", value: "30KG" },
+      { label: "Platform Ground Clearance", value: "22cm" },
+      { label: "Battery Box Ground Clearance", value: "9cm" },
+      { label: "Dimensions Within Fence", value: "86×56cm" },
+      { label: "Net Loading Platform Size", value: "81×60cm" },
+      { label: "Cart Board to Handrail Height", value: "78cm" },
+      { label: "Cart Board Thickness", value: "3cm" },
+      { label: "Fence Height", value: "7cm" },
+      { label: "Baffle Dimensions", value: "50×14cm" },
     ],
   },
+  {
+    value: "1000KG",
+    label: "JCQ-L 110×70",
+    description:
+      "1000KG electric platform transport cart with protective side rails",
+    tooltip:
+      "Load Capacity: 1000KG | Motor: 350W reducer motor | Battery: 36V8Ah | Speed: 0–7 km/h | Range: up to 30km",
+
+    specifications: [
+      { label: "Model", value: "JCQ-L 110×70" },
+      { label: "Actual Dimensions", value: "110×70×3cm" },
+      { label: "Motor Power", value: "350W Reducer Motor" },
+      { label: "Maximum Load Capacity", value: "1000KG" },
+      { label: "Speed", value: "0–7 km/h" },
+      { label: "Charger", value: "42V 2A" },
+      { label: "Charging Duration", value: "4–5 hours" },
+      { label: "Driving Range", value: "0–30 km theoretical range" },
+      {
+        label: "Battery Type",
+        value: "Detachable ternary lithium-ion battery",
+      },
+      { label: "Battery Power", value: "36V8Ah" },
+      { label: "Tire Size", value: "6.5-inch solid rubber tires" },
+      {
+        label: "Brake Type",
+        value: "Electronic point brake + physical brake",
+      },
+      { label: "Handrail Height", value: "100cm" },
+      { label: "Empty Weight", value: "37.3KG" },
+      { label: "Platform Ground Clearance", value: "22cm" },
+      { label: "Battery Box Ground Clearance", value: "9cm" },
+      { label: "Dimensions Within Fence", value: "106×65.5cm" },
+      { label: "Net Loading Platform Size", value: "99×70cm" },
+      { label: "Cart Board to Handrail Height", value: "78cm" },
+      { label: "Cart Board Thickness", value: "3cm" },
+      { label: "Fence Height", value: "7cm" },
+      { label: "Baffle Dimensions", value: "60×14cm" },
+    ],
+  },
+],
+},
   aboutItems: [
   {
     title: "500KG / 1000KG Capacity",
-    text: "Available in two heavy-load configurations.",
+    text: "Available in two load capacities to match different transport requirements.",
   },
   {
     title: "Protective Side Rails",
-    text: "Helps keep cargo safely positioned during transportation.",
+    text: "Raised side rails help keep cargo securely positioned during transport.",
   },
   {
     title: "Up to 30KM Driving Range",
-    text: "Suitable for warehouse and factory logistics.",
+    text: "Designed for efficient warehouse, factory and commercial material transport.",
   },
   {
     title: "Detachable Lithium Battery",
-    text: "Convenient battery removal, charging and replacement.",
+    text: "36V8Ah removable battery with approximately 4–5 hours charging time.",
   },
+],
+  specifications: [
+  { label: "Models", value: "JCQ-L 90×60 / JCQ-L 110×70" },
+  { label: "Actual Dimensions", value: "90×60×3cm / 110×70×3cm" },
+  { label: "Motor Power", value: "Gearless 250W / 350W reducer motor" },
+  { label: "Maximum Load Capacity", value: "500KG / 1000KG" },
+  { label: "Speed", value: "0–5 km/h / 0–7 km/h" },
+  { label: "Charger", value: "42V 2A" },
+  { label: "Charging Duration", value: "4–5 hours" },
+  { label: "Driving Range", value: "0–30 km theoretical range" },
+  { label: "Battery Type", value: "Detachable ternary lithium-ion battery" },
+  { label: "Battery Power", value: "36V8Ah" },
+  { label: "Tire Size", value: "6.5-inch aluminum alloy wheel hub with solid rubber tires" },
+  { label: "Brake Type", value: "Electronic point brake + physical brake" },
+  { label: "Handrail Height", value: "100cm" },
+  { label: "Empty Weight", value: "30KG / 37.3KG" },
+  { label: "Platform Ground Clearance", value: "22cm" },
+  { label: "Battery Box Ground Clearance", value: "9cm" },
+  { label: "Dimensions Within Fence", value: "86×56cm / 106×65.5cm" },
+  { label: "Net Loading Platform Size", value: "81×60cm / 99×70cm" },
+  { label: "Cart Board to Handrail Height", value: "78cm" },
+  { label: "Cart Board Thickness", value: "3cm" },
+  { label: "Fence Height", value: "7cm" },
+  { label: "Baffle Dimensions", value: "50×14cm / 60×14cm" },
+  { label: "Trailer Foot Pedal Size", value: "59.5×28cm" },
+  { label: "Trailer Wheels", value: "10-inch solid wheels" },
+  { label: "Standalone Trailer Weight", value: "13KG" },
 ],
   gallery: [
     {
