@@ -10378,7 +10378,35 @@ advantages: [
       },
     ],
   },
-
+  aboutItems: [
+  {
+    title: "300KG / 400KG Load Capacity",
+    text: "Available as JCD-300 with 300KG capacity and JCD-400 with 400KG capacity.",
+  },
+  {
+    title: "500W Electric Motor",
+    text: "Both models use a reliable 500W electric motor for stair-climbing operations.",
+  },
+  {
+    title: "4–6 Hours Working Time",
+    text: "Designed for extended material handling and delivery operations.",
+  },
+  {
+    title: "Compact Loading Platform",
+    text: "40×30cm platform suitable for boxes, equipment and commercial goods.",
+  },
+],
+specifications: [
+  { label: "Models", value: "JCD-300 / JCD-400" },
+  { label: "Motor Power", value: "500W / 500W" },
+  { label: "Battery", value: "48V12Ah / 60V13Ah" },
+  { label: "Working Time", value: "4–6 hours" },
+  { label: "Load Capacity", value: "300KG / 400KG" },
+  { label: "Packing Size", value: "110×68×40cm / 112×61×53cm" },
+  { label: "G.W / N.W", value: "65KG / 52KG" },
+  { label: "Platform Size", value: "40×30cm" },
+  { label: "Speed", value: "4–7m/min" },
+],
   gallery: [
     {
       src: "/products/stair-climbing-machines/jcd.webp",
@@ -10447,7 +10475,35 @@ advantages: [
       },
     ],
   },
-
+  aboutItems: [
+  {
+    title: "250KG Load Capacity",
+    text: "Designed to transport loads up to 250KG.",
+  },
+  {
+    title: "850W Motor",
+    text: "Powerful electric drive for reliable stair-climbing performance.",
+  },
+  {
+    title: "48V16Ah Battery",
+    text: "Provides approximately 4–5 hours of working time.",
+  },
+  {
+    title: "Tracked Stair-Climbing System",
+    text: "Provides stable traction while moving loads on stairs.",
+  },
+],
+  specifications: [
+  { label: "Model", value: "JCE-250" },
+  { label: "Motor Power", value: "850W" },
+  { label: "Battery", value: "48V16Ah" },
+  { label: "Working Time", value: "4–5 hours" },
+  { label: "Load Capacity", value: "250KG" },
+  { label: "Packing Size", value: "92×65×55cm" },
+  { label: "G.W / N.W", value: "85KG / 60KG" },
+  { label: "Platform Size", value: "53×40cm" },
+  { label: "Speed", value: "4–7m/min" },
+],
   gallery: [
     {
       src: "/products/stair-climbing-machines/jce.webp",
@@ -10523,7 +10579,36 @@ advantages: [
       },
     ],
   },
-
+  aboutItems: [
+  {
+    title: "400KG / 500KG Capacity",
+    text: "Available as JCA-400 and JCA-500.",
+  },
+  {
+    title: "1500W Motor",
+    text: "High-power motor designed for heavy-load stair transportation.",
+  },
+  {
+    title: "Hydraulic Support Rod",
+    text: "Improves stability and loading support.",
+  },
+  {
+    title: "Large 74×60cm Platform",
+    text: "Suitable for larger cargo and industrial equipment.",
+  },
+],
+  specifications: [
+  { label: "Models", value: "JCA-400 / JCA-500" },
+  { label: "Motor Power", value: "1500W" },
+  { label: "Battery", value: "48V12Ah / 60V13Ah" },
+  { label: "Working Time", value: "4–5 hours" },
+  { label: "Load Capacity", value: "400KG / 500KG" },
+  { label: "Packing Size", value: "110×65×52cm" },
+  { label: "G.W / N.W", value: "88KG / 75KG" },
+  { label: "Configuration", value: "Hydraulic support rod" },
+  { label: "Platform Size", value: "74×60cm" },
+  { label: "Speed", value: "4–7m/min" },
+],
   gallery: [
     {
       src: "/products/stair-climbing-machines/jca.webp",
@@ -10599,7 +10684,35 @@ advantages: [
       },
     ],
   },
-
+  aboutItems: [
+  {
+    title: "300KG / 400KG Capacity",
+    text: "Available in two load capacity configurations.",
+  },
+  {
+    title: "850W / 1000W Motor",
+    text: "Motor power depends on the selected model.",
+  },
+  {
+    title: "4–6 Hours Working Time",
+    text: "Suitable for extended daily handling operations.",
+  },
+  {
+    title: "Compact 40×30cm Platform",
+    text: "Designed for convenient cargo and equipment transport.",
+  },
+],
+  specifications: [
+  { label: "Models", value: "JCS-300 / JCS-400" },
+  { label: "Motor Power", value: "850W / 1000W" },
+  { label: "Battery", value: "48V12Ah / 60V13Ah" },
+  { label: "Working Time", value: "4–6 hours" },
+  { label: "Load Capacity", value: "300KG / 400KG" },
+  { label: "Packing Size", value: "110×60×40cm" },
+  { label: "G.W / N.W", value: "60KG / 52KG" },
+  { label: "Platform Size", value: "40×30cm" },
+  { label: "Speed", value: "4–7m/min" },
+],
   gallery: [
     {
       src: "/products/stair-climbing-machines/jcs.webp",
@@ -10668,6 +10781,24 @@ advantages: [
       },
     ],
   },
+  aboutItems: [
+  {
+    title: "500KG Load Capacity",
+    text: "Heavy-duty electric platform cart for commercial and industrial transport.",
+  },
+  {
+    title: "Up to 30KM Driving Range",
+    text: "Theoretical range depends on the transported load.",
+  },
+  {
+    title: "Detachable Lithium Battery",
+    text: "36V8Ah battery with approximately 4–5 hours charging time.",
+  },
+  {
+    title: "Dual Braking System",
+    text: "Electronic point brake combined with a physical brake.",
+  },
+],
 
   gallery: [
     {
@@ -10744,7 +10875,24 @@ advantages: [
       },
     ],
   },
-
+  aboutItems: [
+  {
+    title: "500KG / 1000KG Capacity",
+    text: "Available with 90×60cm and 110×70cm platform configurations.",
+  },
+  {
+    title: "Up to 7KM/H",
+    text: "Maximum speed depends on the selected model.",
+  },
+  {
+    title: "Up to 30KM Range",
+    text: "Designed for efficient factory and warehouse transportation.",
+  },
+  {
+    title: "Optional Trailer",
+    text: "Compatible with a standalone foot-pedal trailer.",
+  },
+],
   gallery: [
     {
       src: "/products/stair-climbing-machines/jcq-f.webp",
@@ -10820,7 +10968,24 @@ advantages: [
       },
     ],
   },
-
+  aboutItems: [
+  {
+    title: "500KG / 1000KG Capacity",
+    text: "Available in two heavy-load configurations.",
+  },
+  {
+    title: "Protective Side Rails",
+    text: "Helps keep cargo safely positioned during transportation.",
+  },
+  {
+    title: "Up to 30KM Driving Range",
+    text: "Suitable for warehouse and factory logistics.",
+  },
+  {
+    title: "Detachable Lithium Battery",
+    text: "Convenient battery removal, charging and replacement.",
+  },
+],
   gallery: [
     {
       src: "/products/stair-climbing-machines/jcq-l.webp",
@@ -10896,7 +11061,35 @@ advantages: [
       },
     ],
   },
-
+  aboutItems: [
+  {
+    title: "300KG / 400KG Capacity",
+    text: "Available as JCL-300 and JCL-400.",
+  },
+  {
+    title: "500W Motor",
+    text: "Reliable electric motor for professional stair transportation.",
+  },
+  {
+    title: "50×41cm Platform",
+    text: "Larger platform provides improved load support.",
+  },
+  {
+    title: "4–6 Hours Working Time",
+    text: "Suitable for regular commercial and professional operations.",
+  },
+],
+  specifications: [
+  { label: "Models", value: "JCL-300 / JCL-400" },
+  { label: "Motor Power", value: "500W" },
+  { label: "Battery", value: "48V12Ah / 60V13Ah" },
+  { label: "Working Time", value: "4–6 hours" },
+  { label: "Load Capacity", value: "300KG / 400KG" },
+  { label: "Packing Size", value: "112×61×53cm" },
+  { label: "G.W / N.W", value: "65KG / 52KG" },
+  { label: "Platform Size", value: "50×41cm" },
+  { label: "Speed", value: "4–7m/min" },
+],
   gallery: [
     {
       src: "/products/stair-climbing-machines/jcl.webp",
@@ -11365,16 +11558,17 @@ const t = await getTranslations("home");
     capacities={currentOptions.capacities}
     aboutItems={currentOptions.aboutItems}
     defaultCapacity={currentOptions.defaultCapacity}
+    specifications={
+  "specifications" in currentProduct
+    ? currentProduct.specifications
+    : []
+}
   />
 )}
 
       {/* KEY FEATURES */}
-      {/* JA SERIES - SPECIAL PRODUCT DETAILS */}
-{product === "ja-series-electric-tank-transporters" && (
-  <JAProductDetails />
-)}
       {/* PRODUCT SPECIFICATIONS TABLE */}
-{product !== "ja-series-electric-tank-transporters" && currentSpecTable && (
+{currentSpecTable && (
   <section className="bg-zinc-100">
     <div className="mx-auto max-w-7xl px-6 py-16 md:py-20">
       <div className="mb-8">

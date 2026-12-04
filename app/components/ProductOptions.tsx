@@ -15,11 +15,15 @@ type AboutItem = {
   title: string;
   text: string;
 };
-
+type Specification = {
+  label: string;
+  value: string;
+};
 type ProductOptionsProps = {
   productName: string;
   capacities: Capacity[];
   aboutItems: AboutItem[];
+  specifications?: Specification[];
   defaultCapacity?: string;
 };
 
@@ -27,6 +31,7 @@ export default function ProductOptions({
   productName,
   capacities,
   aboutItems,
+  specifications = [],
   defaultCapacity,
 }: ProductOptionsProps) {
   const firstCapacity =
@@ -194,6 +199,37 @@ export default function ProductOptions({
             ))}
           </div>
         </div>
+        {/* PRODUCT SPECIFICATIONS */}
+{specifications.length > 0 && (
+  <div className="mt-8 overflow-hidden rounded-3xl border border-zinc-200 bg-white">
+    <div className="bg-zinc-950 px-6 py-5 text-white">
+      <p className="text-sm font-bold uppercase tracking-[0.18em] text-orange-500">
+        Technical Data
+      </p>
+
+      <h3 className="mt-2 text-2xl font-black">
+        Product Specifications
+      </h3>
+    </div>
+
+    <div className="divide-y divide-zinc-200">
+      {specifications.map((spec) => (
+        <div
+          key={spec.label}
+          className="grid grid-cols-1 gap-2 px-6 py-4 md:grid-cols-[260px_1fr]"
+        >
+          <div className="font-bold text-zinc-900">
+            {spec.label}
+          </div>
+
+          <div className="text-zinc-600">
+            {spec.value}
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+)}
       </div>
     </section>
   );
