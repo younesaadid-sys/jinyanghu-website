@@ -26,7 +26,7 @@ export default async function Home() {
 {/* HERO */}
 <section
   id="home"
-  className="relative overflow-hidden bg-zinc-950 text-white"
+  className="hero-world-map relative overflow-hidden bg-zinc-950 text-white"
 >
   {/* BACKGROUND EFFECT */}
   <div className="absolute inset-0 opacity-20">
