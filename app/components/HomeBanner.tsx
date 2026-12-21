@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useEffect, useState } from "react";
 
 const banners = [
-  "/banners/banner-1.png?v=2",
+  "/banners/banner-1-v2.png",
   "/banners/banner-2.png",
   "/banners/banner-3.png",
   "/banners/banner-4.png",
